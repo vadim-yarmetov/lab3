@@ -250,7 +250,8 @@ Error_Handler();
 	    		 file_name[j][counter] = dop_buffer[i];
 	    		 counter++;
 	    	 }
-	    	 else {
+	    	 else
+	    	 {
 	    		 file_name[j][counter] = '\0';
 	    		 counter = 0;
 	    		 j++;
