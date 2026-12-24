@@ -345,6 +345,10 @@ Error_Handler();
   	  uint8_t dst2[512] = {0};
   	  HAL_SD_ReadBlocks(&hsd1, dst2, 0, 1, 1000);
 
+  	  HAL_SD_WriteBlocks(&hsd1, dst2, 0, 1, 1000);
+
+  	  HAL_SD_ReadBlocks(&hsd1, dst2, 0, 1, 1000);
+
 	//HAL_StatusTypeDef e=HAL_SD_ReadBlocks(&hsd1, dst, Addr,1, TIMEOUT);
 
   /* USER CODE END 2 */
